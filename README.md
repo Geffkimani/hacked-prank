@@ -2,7 +2,6 @@
 
 Welcome to the Pro Ultimate Matrix Prank, a harmless but spectacular script designed to simulate a flashy, hacker-style takeover of a computer screen. It's perfect for a bit of fun with friends and colleagues, triggering a dazzling array of terminal animations only when the machine is idle.
 
-![GIF Placeholder: A short animation showing the various prank modes in action would go here.]
 
 ## Features
 
